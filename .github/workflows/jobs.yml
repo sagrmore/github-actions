@@ -6,7 +6,7 @@ jobs:
 
         steps:
             - name: get-repo-code
-              uses: actions/checkout@v4
+              uses: actions/checkout@v5
 
             - name: validate-html-file
               run: test -f index.html
@@ -16,7 +16,7 @@ jobs:
 
         steps:
             - name: get-repo-code
-              uses: actions/checkout@v4
+              uses: actions/checkout@v5
 
             - name: validate-js-file
               run: test -f script.js
@@ -30,7 +30,7 @@ jobs:
 
         steps:
             - name: get-repo-code
-              uses: actions/checkout@v4
+              uses: actions/checkout@v5
 
             - name: validate-js-code
               run: node --check script.js
