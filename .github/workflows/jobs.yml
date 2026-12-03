@@ -25,7 +25,7 @@ jobs:
               run: node --check script.js
 
     validate-code:
-        # needs: [validate-html, validate-js]
+        needs: [validate-html, validate-js]
         runs-on: ubuntu-latest
 
         steps:
